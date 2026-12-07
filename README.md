@@ -22,6 +22,10 @@ Repositório dedicado aos meus estudos, exercícios e anotações em Python, org
     *   Série temporal de 1998 a 2024 (107 mil registros) agregada por mês, decomposta em tendência e sazonalidade e prevista com Holt-Winters e SARIMA, comparados por MAE e RMSE.
     *   Bibliotecas: `pandas`, `statsmodels`, `pmdarima`, `scikit-learn` e `matplotlib`.
 
+*   **[Análise de sets de LEGO (1970–2022)](./Projetos/LEGO_Sets/)** — projeto em grupo
+    *   Análise exploratória de 18 mil sets em 10 perguntas, da complexidade dos kits ao longo das décadas ao preço por peça e ao crescimento do público adulto.
+    *   Bibliotecas: `pandas`, `numpy`, `matplotlib` e `seaborn`.
+
 ---
 
 ### 📂 Estrutura do Repositório
