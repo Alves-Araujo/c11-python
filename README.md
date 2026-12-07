@@ -12,7 +12,7 @@
 
 Repositório dedicado aos meus estudos, exercícios e anotações em Python, organizado por atividades práticas.
 
-> 📖 **Repositório de consulta.** Os notebooks estão com as saídas salvas, então dá para ler tudo direto pelo GitHub, sem executar nada. Os datasets usados nos exercícios acompanham as respectivas pastas.
+> 📖 **Repositório de consulta.** Os notebooks estão com as saídas salvas, então dá para ler tudo direto pelo GitHub, sem executar nada. Os datasets usados nos exercícios acompanham as respectivas pastas, exceto os da Atividade 07.
 
 ---
 
@@ -37,6 +37,19 @@ Repositório dedicado aos meus estudos, exercícios e anotações em Python, org
     *   Introdução à análise de dados em Python utilizando a biblioteca `pandas`.
     *   Exercícios resolvidos analisando um dataset de missões espaciais (`space.csv`), abordando a leitura de arquivos separados por ponto e vírgula, filtragem de dados específicos e cálculos de porcentagem de sucesso.
     *   Aplicações de funções estatísticas e de agrupamento do Pandas, como o cálculo de média de gastos (`mean()`), obtenção de valores máximos (`max()`) e contagem da quantidade de missões por empresa com `value_counts()`.
+
+*   **[Atividade 05](./Atividades/Atividade_05/)** — Pandas
+    *   Criação e operações com `Series`, seleção de linhas e colunas com `loc` e `iloc` e fatiamento de `DataFrames`.
+    *   Análise do dataset de países (`paises.csv`): filtros por região, agrupamentos com `groupby` (média de alfabetização e estatísticas de população por região), funções aplicadas com `apply()` e exportação de novos arquivos CSV.
+
+*   **[Atividade 06](./Atividades/Atividade_06/)** — Visualização de dados
+    *   Gráficos com `matplotlib` a partir dos datasets de países (`paises.csv`) e de missões espaciais (`space.csv`): linhas com estilos customizados, barras, pizza, dispersão e `subplots` lado a lado.
+    *   Gráficos com `seaborn`: correlações em heatmap, distribuições com histograma e curva de densidade, boxplots e regplots, usando também os datasets `iris`, `titanic` e `mpg` do próprio Seaborn.
+
+*   **[Atividade 07](./Atividades/Atividade_07/)** — Séries temporais
+    *   Leitura de datas como índice, plotagem das séries e decomposição em tendência, sazonalidade e resíduo com `seasonal_decompose` (`statsmodels`).
+    *   Escolha entre decomposição aditiva e multiplicativa de acordo com o comportamento de cada série, com a interpretação escrita dos resultados (tráfego aéreo de passageiros e emissões de CO₂).
+    *   Os datasets `airtravel.csv` e `co2_emissions.csv` fazem parte do material da disciplina e não estão incluídos; os gráficos e as respostas ficam visíveis pelas saídas salvas.
 
 *   **[Simulados](./Simulados/)**
     *   Resolução do Simulado P1 estruturado no Google Colab.
