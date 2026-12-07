@@ -16,6 +16,14 @@ Repositório dedicado aos meus estudos, exercícios e anotações em Python, org
 
 ---
 
+### 🚀 Projetos
+
+*   **[Previsão de casos de dengue em Taiwan](./Projetos/Previsao_Dengue/)** — projeto em grupo
+    *   Série temporal de 1998 a 2024 (107 mil registros) agregada por mês, decomposta em tendência e sazonalidade e prevista com Holt-Winters e SARIMA, comparados por MAE e RMSE.
+    *   Bibliotecas: `pandas`, `statsmodels`, `pmdarima`, `scikit-learn` e `matplotlib`.
+
+---
+
 ### 📂 Estrutura do Repositório
 
 *   **[Atividade 01](./Atividades/Atividade_01/)**
