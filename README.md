@@ -1,13 +1,16 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="C11 · Python" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="C11 · Python">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" alt="Google Colab" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Python-EFF2F5?style=flat-square&logo=python&logoColor=1F2328" height="22" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=E6EDF3"><img src="https://img.shields.io/badge/NumPy-EFF2F5?style=flat-square&logo=numpy&logoColor=1F2328" height="22" alt="NumPy"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Pandas-EFF2F5?style=flat-square&logo=pandas&logoColor=1F2328" height="22" alt="Pandas"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Jupyter-EFF2F5?style=flat-square&logo=jupyter&logoColor=1F2328" height="22" alt="Jupyter"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Colab-161B22?style=flat-square&logo=googlecolab&logoColor=E6EDF3"><img src="https://img.shields.io/badge/Colab-EFF2F5?style=flat-square&logo=googlecolab&logoColor=1F2328" height="22" alt="Google Colab"></picture>
 </p>
 
 Repositório dedicado aos meus estudos, exercícios e anotações em Python, organizado por atividades práticas.
@@ -16,7 +19,7 @@ Repositório dedicado aos meus estudos, exercícios e anotações em Python, org
 
 ---
 
-### 🚀 Projetos
+### Projetos
 
 *   **[Previsão de casos de dengue em Taiwan](./Projetos/Previsao_Dengue/)** — projeto em grupo
     *   Série temporal de 1998 a 2024 (107 mil registros) agregada por mês, decomposta em tendência e sazonalidade e prevista com Holt-Winters e SARIMA, comparados por MAE e RMSE.
@@ -28,7 +31,7 @@ Repositório dedicado aos meus estudos, exercícios e anotações em Python, org
 
 ---
 
-### 📂 Estrutura do Repositório
+### Estrutura do Repositório
 
 *   **[Atividade 01](./Atividades/Atividade_01/)**
     *   Exercícios práticos focados em fundamentos e lógica básica de programação.
